@@ -2,7 +2,7 @@ import pytest
 from app import app as flask_app # Renomme pour éviter conflit
 
 @pytest.fixture
-def app()
+def app():
     """Crée une instance de l'application Flask pour les tests."""
     yield flask_app
 
